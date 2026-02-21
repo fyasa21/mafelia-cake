@@ -79,8 +79,9 @@ export const boluItems: MenuItem[] = [
       { size: "Sedang", price: 35000 },
     ],
   },
-  { name: "Bolen, Banana, Cheese", price: 52500 },
+  { name: "Bolen, Banana, Cheese Roll", price: 52500 },
   { name: "Kue Nampan", priceRange: "30.000 - 125.000" },
+  { name: "Marmer Cake", price: 135000 },
 ];
 
 export const cookieItems: MenuItem[] = [
